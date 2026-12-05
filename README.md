@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/header.svg" width="100%" alt="Blueprint Title Block">
-<img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/about.svg" width="100%" alt="Blueprint Notes & Properties">
-<img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/skills.svg" width="100%" alt="Blueprint Parts List">
-<img src="https://ryme.md/api/render/blueprint-github-stats?u=itzstalker&bg=0e3a6e&fg=f1ece1&accent=ffffff&muted=7d9fc4" width="100%" alt="Blueprint Activity Sheet">
-<img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/footer.svg" width="100%" alt="Blueprint Approvals">
+<div align="center">
+<img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/header.svg" width="100%" alt="Blueprint Title Block"><img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/about.svg" width="100%" alt="Blueprint Notes & Properties"><img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/skills.svg" width="100%" alt="Blueprint Parts List"><img src="https://ryme.md/api/render/blueprint-github-stats?u=itzstalker&bg=0e3a6e&fg=f1ece1&accent=ffffff&muted=7d9fc4" width="100%" alt="Blueprint Activity Sheet"><img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/footer.svg" width="100%" alt="Blueprint Approvals">
+</div>
