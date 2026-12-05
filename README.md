@@ -1,16 +1,22 @@
-## Hi there 👋
+itzstalker/itzstalker/main.
 
-<!--
-**itzstalker/itzstalker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+itzstalker
+<img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/header.svg" width="100%" alt="Celestial Chart">
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/about.svg" width="100%" alt="Celestial Almanac">
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/skills.svg" width="100%" alt="Celestial Catalogue">
+
+<br/>
+
+<img src="https://ryme.md/api/render/celestial-github-stats?u=itzstalker&bg=0e1530&fg=eef2fb&accent=d9b25b&muted=9fb1d6" width="100%" alt="Celestial Observatory">
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/itzstalker/itzstalker/main/footer.svg" width="100%" alt="Celestial Sign-off">
+copy
+Live stats URLs encode every theme + content tweak above
